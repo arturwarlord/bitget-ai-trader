@@ -1,7 +1,15 @@
 {
   "created_at_utc": "2026-10-10T16:02:48.428367+00:00",
-  "last_processed_timestamp": 1795883400000,
-  "position": null,
+  "last_processed_timestamp": 1795905000000,
+  "position": {
+    "side": -1,
+    "entry_price": 59373.0,
+    "entry_timestamp": 1795888800000,
+    "stop": 59605.56222885859,
+    "target": 59024.15665671212,
+    "bars_held": 19,
+    "trend_regime": "strong"
+  },
   "pending": null,
   "trades": [
     {
@@ -377,5 +385,5 @@
     "weak"
   ],
   "estimated_round_trip_cost_pct": 0.15999999999999998,
-  "updated_at_utc": "2026-11-28T16:58:06.111827+00:00"
+  "updated_at_utc": "2026-11-28T22:50:54.127196+00:00"
 }
