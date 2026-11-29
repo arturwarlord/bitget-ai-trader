@@ -1,16 +1,11 @@
 {
   "created_at_utc": "2026-10-10T16:02:48.428367+00:00",
-  "last_processed_timestamp": 1795905000000,
-  "position": {
-    "side": -1,
-    "entry_price": 59373.0,
-    "entry_timestamp": 1795888800000,
-    "stop": 59605.56222885859,
-    "target": 59024.15665671212,
-    "bars_held": 19,
+  "last_processed_timestamp": 1795923000000,
+  "position": null,
+  "pending": {
+    "atr": 99.56743894277825,
     "trend_regime": "strong"
   },
-  "pending": null,
   "trades": [
     {
       "side": "SHORT",
@@ -374,9 +369,20 @@
       "exit_reason": "take_profit",
       "bars_held": 13,
       "trend_regime": "strong"
+    },
+    {
+      "side": "SHORT",
+      "entry_timestamp": 1795888800000,
+      "exit_timestamp": 1795916700000,
+      "entry_price": 59373.0,
+      "exit_price": 59214.1,
+      "net_return_pct": 0.10763,
+      "exit_reason": "max_holding_time",
+      "bars_held": 32,
+      "trend_regime": "strong"
     }
   ],
-  "equity": 0.9749591316983252,
+  "equity": 0.9760084808702508,
   "strategy": "SHORT-only EMA20 pullback, EMA50<EMA200, recent RSI>=58, weak/strong trend only",
   "stop_atr_multiplier": 1.5,
   "target_r_multiple": 1.5,
@@ -385,5 +391,5 @@
     "weak"
   ],
   "estimated_round_trip_cost_pct": 0.15999999999999998,
-  "updated_at_utc": "2026-11-28T22:50:54.127196+00:00"
+  "updated_at_utc": "2026-11-29T03:48:14.444525+00:00"
 }
