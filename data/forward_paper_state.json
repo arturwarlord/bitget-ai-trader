@@ -1,6 +1,6 @@
 {
   "created_at_utc": "2026-10-10T16:02:48.428367+00:00",
-  "last_processed_timestamp": 1796443200000,
+  "last_processed_timestamp": 1796479200000,
   "position": null,
   "pending": null,
   "trades": [
@@ -432,5 +432,5 @@
     "weak"
   ],
   "estimated_round_trip_cost_pct": 0.15999999999999998,
-  "updated_at_utc": "2026-12-05T04:28:02.724519+00:00"
+  "updated_at_utc": "2026-12-05T14:29:04.074275+00:00"
 }
